@@ -1,0 +1,13 @@
+{
+  "name": "Dinesh Mokariya",
+  "short_name": "D. Mokariya",
+  "description": "Founder of Swarnim Capital. Built Ishto, sold 2019.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#123f2f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
